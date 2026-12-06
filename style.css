@@ -26,6 +26,13 @@
     --margin-small: 15px;
 }
 
+::selection {
+  color: transparent;
+  background: transparent;
+  text-shadow: 5px 5px 0px var(--text-color-active);
+  /* text-shadow: -100px 50px 0px var(--text-color-primary);*/ /* Glitch */ 
+}
+
 * {
     margin: 0;
     padding: 0;
