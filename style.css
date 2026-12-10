@@ -22,7 +22,7 @@
     --text-color-secondary: #9a9a9a;
     --text-color-active: #ff1010;
     --background-color: #f4f4f4;
-    --margin-large: 50px;
+    --margin-large: 65px;
     --margin-small: 15px;
 }
 
@@ -185,6 +185,15 @@ a:hover {
 
 .five {
     grid-row: 5;
+    display: grid;
+    grid-template-columns: subgrid;
+    flex-direction: column;
+    justify-content: left;
+    margin-bottom: var(--margin-large);
+}
+
+.six {
+    grid-row: 6;
     display: grid;
     grid-template-columns: subgrid;
     flex-direction: column;
